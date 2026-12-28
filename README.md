@@ -62,7 +62,7 @@ An event management web application developed as part of my Diploma Final Year P
 
 **Project Type:** Diploma Final Year Project
 
-[View Project](https://github.com/Uddhav921/PlanifyEventHub)
+[View Project](https://github.com/sarthaksj37-code/Planify-The-Event-Hub)
 
 ---
 
