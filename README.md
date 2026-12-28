@@ -1,90 +1,77 @@
-<h1 align="center">Hi 👋, I'm Sarthak Joshi</h1>
+# Hi 👋, I'm Sarthak Joshi
 
-<h3 align="center">Computer Engineering Student | Aspiring Software Developer</h3>
+### Computer Engineering Student | Aspiring Software Developer
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Exploring+Software+Development;Learning+DSA+with+C%2B%2B;Building+Real+World+Projects;Always+Learning+Something+New" />
-</p>
+I'm a Computer Engineering student passionate about software development, problem-solving, and building practical applications.
 
----
-
-## 👨‍💻 About Me
-
-- 🎓 Computer Engineering Student
-- 💻 Interested in Software Development and Problem Solving
-- 🚀 Building real-world projects
-- 🌱 Currently learning **C++, DSA, JavaScript and React.js**
-- 🎯 Working towards becoming a Software Developer
-- 🤝 Open to collaborating on interesting projects
+- 🎓 Pursuing B.Tech in Computer Engineering.
+- 💻 Interested in Software Development and Full Stack Development.
+- 🌱 Currently learning Data Structures & Algorithms and MERN Stack Development.
+- 🚀 Building real-world projects to strengthen my development skills.
+- 🎯 Preparing for software development internships and placement opportunities.
+- 🤝 Open to collaborating on interesting projects.
 
 ---
 
 ## 🛠️ Tech Stack
 
 ### Programming Languages
+![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-<p>
-  <img src="https://skillicons.dev/icons?i=cpp,java,html,css,js" />
-</p>
+### Frontend Development
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 
-### Currently Learning
-
-<p>
-  <img src="https://skillicons.dev/icons?i=react" />
-</p>
+### Backend Development
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
 
 ### Databases
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mysql,mongodb" />
-</p>
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
 ### Tools & Platforms
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
-</p>
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ---
 
 ## 🚀 Featured Projects
 
-| Project | Description | Technologies |
-|---|---|---|
-| MoneyMap | Personal Expense Tracker and Budget Management | React, MySQL |
-| Business Portfolio Website | Website for a Mechanical & Fasteners Business | HTML, CSS, JavaScript |
-| C++ DSA | Data Structures and Algorithms Practice | C++ |
+### 1. MoneyMap – Personal Finance Management System
+
+A full-stack personal finance management application designed to help users track income, manage expenses, and organise budgets.
+
+**Technologies:** React.js, Node.js, Express.js, MySQL
+
+[View Project](https://github.com/sarthaksj37-code/MoneyMap_Personal-Finance-management-System)
 
 ---
 
-## 📊 GitHub Statistics
+### 2. Planify – The Event Hub
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=sarthaksj37-code&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sarthaksj37-code&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+An event management web application developed as part of my Diploma Final Year Project. The platform enables users to explore events and manage event-related activities.
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=sarthaksj37-code&theme=tokyonight&hide_border=true" />
-</p>
+**Technologies:** PHP, MySQL, HTML, CSS, JavaScript
+
+**Project Type:** Diploma Final Year Project
+
+[View Project](https://github.com/Uddhav921/PlanifyEventHub)
 
 ---
 
 ## 🤝 Connect With Me
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/sarthak-joshi-8149a1251/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=linkedin" width="40"/>
-  </a>
-  <a href="https://github.com/sarthaksj37-code" target="_blank">
-    <img src="https://skillicons.dev/icons?i=github" width="40"/>
-  </a>
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sarthak-joshi-8149a1251/)
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sarthaksj37-code)
 
 ---
 
-<h3 align="center">💡 Learning by Building. Growing by Solving.</h3>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sarthaksj37-code&label=Profile%20Views&color=blue&style=flat" />
-</p>
+### 💡 Learning by Building. Growing by Solving.
